@@ -1,0 +1,17 @@
+# Keep secrets and runtime state out of the Docker image (Dockerfile uses COPY . .)
+.env
+.credentials
+.arena-credentials
+.arena-*
+.poker-state
+.adaptive-state
+decisions.jsonl
+*.log
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.git/
+hostings.md
